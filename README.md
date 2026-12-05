@@ -120,6 +120,5 @@ To prevent login loops, silent auto-relogins, and coin-slot connection errors, v
 
 This portal is shared **100% free** with no strings attached. If it helped your setup and you would like to support future updates, voluntary donations of any amount are greatly appreciated:
 
-* **GCash:** `[09XX-XXX-XXXX / Name]`
-* **Maya:** `[09XX-XXX-XXXX / Name]`
+* **GCash:** `[0950-462-7053 / Ra*** L***]`
 * **Facebook / Updates:** [facebook.com/mark.fbacc](https://www.facebook.com/mark.fbacc)
