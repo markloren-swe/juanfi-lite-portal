@@ -1,0 +1,39 @@
+====================================================================
+ PROPRIETARY FREEWARE LICENSE - ALL RIGHTS RESERVED
+ JuanFi Lite Hotspot Portal (v8)
+====================================================================
+
+Copyright (c) 2026 Original Author (@markloren.fbacc)
+All Rights Reserved.
+
+1. GRANT OF FREE USE
+   This software ("JuanFi Lite Portal") is provided FREE OF CHARGE for
+   personal and commercial Piso Wi-Fi / MikroTik Hotspot deployment on
+   your own routers and vending machines.
+
+2. PERMITTED CONFIGURATION
+   You may edit "hotspot/assets/js/config.js" solely to configure your
+   own vendo IP addresses, authentication options, branding, marquee
+   announcement, and optional alert settings. You may also place your
+   own MP3 sound files inside "hotspot/assets/".
+
+3. RESTRICTIONS (STRICTLY PROHIBITED)
+   Without prior written permission from the Original Author, you may NOT:
+   - Sell, resell, rent, lease, or bundle this portal for profit;
+   - Modify, reverse-engineer, decompile, or alter core portal files
+     (HTML templates, core.js, lite.css) to create derivative works;
+   - Remove, obscure, or replace copyright notices or attribution;
+   - Rebrand, repackage, re-upload, or redistribute modified versions
+     or unofficial "updates" / "rebuilds" publicly or privately.
+
+4. OFFICIAL RELEASES ONLY
+   Only the Original Author holds the right to develop, package, and
+   publish official future versions and updates of JuanFi Lite Portal.
+
+5. UNOFFICIAL / NO WARRANTY DISCLAIMER
+   This is an independent community-built portal and is NOT an official
+   release of JuanFi. The software is provided "AS IS", without warranty
+   of any kind, express or implied. In no event shall the author be
+   liable for any claim, damages, lost revenue, or router/hardware
+   issues arising from the use of this software. Always back up your
+   existing hotspot folder and test before deploying to live vendos.
