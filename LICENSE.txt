@@ -3,7 +3,7 @@
  JuanFi Lite Hotspot Portal (v8)
 ====================================================================
 
-Copyright (c) 2026 Original Author (@markloren.fbacc)
+Copyright (c) 2026 Original Author (@mark.fbacc)
 All Rights Reserved.
 
 1. GRANT OF FREE USE
